@@ -1,0 +1,1 @@
+"""BrandCraft FastAPI backend package."""

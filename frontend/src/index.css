@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-bodoni: "Bodoni MT", "Bodoni Moda", Didot, "Times New Roman", serif;
+  --font-cursive: "Great Vibes", "Brush Script MT", cursive;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-burgundy-50: #fdf2f4;
+  --color-burgundy-100: #fbe6ea;
+  --color-burgundy-200: #f5cfd8;
+  --color-burgundy-600: #8c1d3d;
+  --color-burgundy-700: #731430;
+  --color-burgundy-800: #5c0f26;
+  --color-burgundy-900: #420a1b;
+  --color-burgundy-950: #290510;
+
+  --color-gold-100: #fbf3d5;
+  --color-gold-200: #f5e2a8;
+  --color-gold-300: #ebd07a;
+  --color-gold-400: #dfb74b;
+  --color-gold-500: #d4af37;
+  --color-gold-600: #b08b22;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #faf8f9;
+    color: #111115;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-bodoni-bold {
+    font-family: var(--font-bodoni);
+    font-weight: 700;
+  }
+
+  .font-brand-cursive {
+    font-family: var(--font-cursive);
+    font-weight: 400;
+  }
+}
